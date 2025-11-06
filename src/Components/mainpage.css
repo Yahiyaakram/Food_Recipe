@@ -1,0 +1,37 @@
+.searchBar{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 50px;
+}
+
+.searchBar input{
+    width: 400px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 22px;
+    border: none;
+    background-color: #e7e7e7;
+}
+
+.searchBar button{
+    width: 90px;
+    background-color: orange;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+}
+
+.head{
+  text-align: center;
+  margin: 50px 0px;
+  font-size: 24px;
+  color: rgb(245, 194, 100);
+}
+
+.para{
+    text-align: center;
+    font-size: 16px;
+    color: rgb(57, 55, 55);
+}
